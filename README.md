@@ -12,7 +12,13 @@ The installed program is called **Tures55 Dictator**. It is free (MIT license). 
 
 Basta un clic sulla stella ⭐ in alto a destra di questa pagina: aiuta altre persone a trovarlo. / One click on the ⭐ at the top right of this page helps others find it.
 
-<!-- VIDEO -->
+## 🎬 Video guida / Video guide
+
+[![Guarda la guida in video / Watch the video guide](https://img.youtube.com/vi/MgteLmklpl4/maxresdefault.jpg)](https://youtu.be/MgteLmklpl4)
+
+**[▶️ Italiano](https://youtu.be/MgteLmklpl4)** · **[▶️ English](https://youtu.be/x_OKFshsrKs)**
+
+Dall'installazione alla prima dettatura, in meno di 3 minuti. / From installation to your first dictation, in under 3 minutes.
 
 ![Tures55 Dictator: il testo compare mentre parli / text appears while you speak](presentazione/dettatura_it.gif)
 
