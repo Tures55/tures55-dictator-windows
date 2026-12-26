@@ -24,10 +24,10 @@ Dall'installazione alla traduzione dal vivo, in 4 minuti. / From installation to
 
 ## ⬇️ Scarica / Download
 
-### **[⬇️ Scarica Tures55 Dictator per Windows / Download for Windows](https://github.com/Tures55/tures55-dictator-windows/releases/download/v1.2.2/Tures55Dictator-1.2.2-Setup.exe)**
+### **[⬇️ Scarica Tures55 Dictator per Windows / Download for Windows](https://github.com/Tures55/tures55-dictator-windows/releases/download/v1.2.3/Tures55Dictator-1.2.3-Setup.exe)**
 
-Il clic scarica subito `Tures55Dictator-1.2.2-Setup.exe` (circa 30 MB): aprilo e segui i passi. Non servono permessi di amministratore. Al primo avvio il programma scarica da solo il modello di riconoscimento vocale (circa 530 MB, una volta sola).
-One click downloads `Tures55Dictator-1.2.2-Setup.exe` (about 30 MB): open it and follow the steps. No administrator rights needed. On first start the program downloads the speech recognition model by itself (about 530 MB, only once).
+Il clic scarica subito `Tures55Dictator-1.2.3-Setup.exe` (circa 30 MB): aprilo e segui i passi. Non servono permessi di amministratore. Al primo avvio il programma scarica da solo il modello di riconoscimento vocale (circa 530 MB, una volta sola).
+One click downloads `Tures55Dictator-1.2.3-Setup.exe` (about 30 MB): open it and follow the steps. No administrator rights needed. On first start the program downloads the speech recognition model by itself (about 530 MB, only once).
 
 > Windows SmartScreen potrebbe avvisare che il programma non è firmato: scegli «Ulteriori informazioni» → «Esegui comunque».
 > Windows SmartScreen may warn that the program is unsigned: choose "More info" → "Run anyway".
