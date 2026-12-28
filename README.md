@@ -1,10 +1,10 @@
 # Tures55 Dictator for Windows — live voice dictation and translation, typed where the cursor is
 
-**Dettatura vocale dal vivo per Windows: parli e il testo compare dove c'è il cursore, parola per parola. E, se vuoi, subito sotto la traduzione in 20 lingue. Tutto sul tuo computer, senza Internet.**
-**Live voice dictation for Windows: you speak and the text appears where the cursor is, word by word. And, if you like, the translation right below in 20 languages. Everything stays on your computer, offline.**
+**Dettatura vocale dal vivo per Windows: parli e il testo compare dove c'è il cursore, parola per parola. E, se vuoi, subito sotto la traduzione in 20 lingue. Dettatura e traduzione si fanno sul tuo computer, anche senza Internet.**
+**Live voice dictation for Windows: you speak and the text appears where the cursor is, word by word. And, if you like, the translation right below in 20 languages. Dictation and translation run on your computer, even offline.**
 
-Il programma installato si chiama **Tures55 Dictator**. È gratuito; il codice sorgente completo lo riceve chi fa una donazione, per uso personale. Internet serve solo la prima volta, per scaricare il modello.
-The installed program is called **Tures55 Dictator**. It is free; donors receive the complete source code, for personal use. Internet is needed only the first time, to download the model.
+Il programma installato si chiama **Tures55 Dictator**. È gratuito; il codice sorgente completo lo riceve chi fa una donazione, per uso personale. Internet serve la prima volta, per scaricare il modello; poi funziona anche senza. Una volta al giorno, se Internet c'è, fa un [conteggio anonimo dei computer](#conteggio-anonimo-dei-computer), che puoi spegnere.
+The installed program is called **Tures55 Dictator**. It is free; donors receive the complete source code, for personal use. Internet is needed the first time, to download the model; after that it also works offline. Once a day, if you are online, it does an [anonymous computer count](#anonymous-computer-count), which you can turn off.
 
 [![Download totali / Total downloads](https://img.shields.io/github/downloads/Tures55/tures55-dictator-windows/total?label=download%20totali&style=for-the-badge&color=brightgreen)](https://github.com/Tures55/tures55-dictator-windows/releases/latest)
 
@@ -24,10 +24,10 @@ Dall'installazione alla traduzione dal vivo, in 4 minuti. / From installation to
 
 ## ⬇️ Scarica / Download
 
-### **[⬇️ Scarica Tures55 Dictator per Windows / Download for Windows](https://github.com/Tures55/tures55-dictator-windows/releases/download/v1.2.3/Tures55Dictator-1.2.3-Setup.exe)**
+### **[⬇️ Scarica Tures55 Dictator per Windows / Download for Windows](https://github.com/Tures55/tures55-dictator-windows/releases/download/v1.2.4/Tures55Dictator-1.2.4-Setup.exe)**
 
-Il clic scarica subito `Tures55Dictator-1.2.3-Setup.exe` (circa 30 MB): aprilo e segui i passi. Non servono permessi di amministratore. Al primo avvio il programma scarica da solo il modello di riconoscimento vocale (circa 530 MB, una volta sola).
-One click downloads `Tures55Dictator-1.2.3-Setup.exe` (about 30 MB): open it and follow the steps. No administrator rights needed. On first start the program downloads the speech recognition model by itself (about 530 MB, only once).
+Il clic scarica subito `Tures55Dictator-1.2.4-Setup.exe` (circa 30 MB): aprilo e segui i passi. Non servono permessi di amministratore. Al primo avvio il programma scarica da solo il modello di riconoscimento vocale (circa 530 MB, una volta sola).
+One click downloads `Tures55Dictator-1.2.4-Setup.exe` (about 30 MB): open it and follow the steps. No administrator rights needed. On first start the program downloads the speech recognition model by itself (about 530 MB, only once).
 
 > Windows SmartScreen potrebbe avvisare che il programma non è firmato: scegli «Ulteriori informazioni» → «Esegui comunque».
 > Windows SmartScreen may warn that the program is unsigned: choose "More info" → "Run anyway".
@@ -63,7 +63,7 @@ L'installazione è quella classica di Windows e non chiede permessi di amministr
 
 ### 2. Primo avvio: il modello
 
-La prima volta il programma scarica il modello di riconoscimento vocale **Cohere Transcribe 2 Nano** (circa 530 MB). Si vede una finestra con la barra di avanzamento; poi non serve più Internet.
+La prima volta il programma scarica il modello di riconoscimento vocale **Cohere Transcribe 2 Nano** (circa 530 MB). Si vede una finestra con la barra di avanzamento; poi il programma funziona anche senza Internet.
 
 ![Scaricamento del modello](presentazione/primo_avvio_it.png)
 
@@ -126,7 +126,13 @@ Nelle impostazioni scegli la **lingua della traduzione**, **quando tradurre** (a
 
 ### Riservatezza
 
-L'audio **non lascia mai il computer**: niente server, niente account, niente pubblicità. Funziona anche senza Internet.
+L'audio e i testi **non lasciano mai il computer**: niente account, niente pubblicità. Funziona anche senza Internet.
+
+### Conteggio anonimo dei computer
+
+Una volta al giorno il programma scarica un file di pochi byte da GitHub: serve solo a contare quanti computer lo usano. Non manda nomi, codici o contenuti. Come per ogni scaricamento, GitHub vede l'indirizzo Internet; noi vediamo solo il totale.
+
+Si spegne quando vuoi: clic destro sull'icona vicino all'orologio → **Impostazioni…** → togli la spunta a **«Conteggio anonimo dei computer»** → **Salva e riavvia**. Senza Internet il conteggio salta e il programma funziona lo stesso.
 
 ### Domande frequenti
 
@@ -163,7 +169,7 @@ A standard Windows installation, no administrator rights needed. You can choose 
 
 ### 2. First start: the model
 
-The first time, the program downloads the **Cohere Transcribe 2 Nano** speech recognition model (about 530 MB), with a progress window. After that, no Internet is needed.
+The first time, the program downloads the **Cohere Transcribe 2 Nano** speech recognition model (about 530 MB), with a progress window. After that, the program also works offline.
 
 ![Model download](presentazione/primo_avvio_en.png)
 
@@ -226,7 +232,13 @@ In the settings you choose the **translation language**, **when to translate** (
 
 ### Privacy
 
-Audio **never leaves your computer**: no servers, no account, no ads. It works offline.
+Audio and text **never leave your computer**: no account, no ads. It also works offline.
+
+### Anonymous computer count
+
+Once a day the program downloads a tiny file from GitHub, only to count how many computers use it. It sends no names, identifiers or content. As with any download, GitHub sees the Internet address; we only see the total.
+
+Turn it off whenever you like: right-click the icon near the clock → **Settings…** → untick **"Anonymous computer count"** → **Save and restart**. Without Internet the count is skipped and the program works all the same.
 
 ### FAQ
 
