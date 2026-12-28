@@ -24,10 +24,10 @@ Dall'installazione alla traduzione dal vivo, in 4 minuti. / From installation to
 
 ## ⬇️ Scarica / Download
 
-### **[⬇️ Scarica Tures55 Dictator per Windows / Download for Windows](https://github.com/Tures55/tures55-dictator-windows/releases/download/v1.2.4/Tures55Dictator-1.2.4-Setup.exe)**
+### **[⬇️ Scarica Tures55 Dictator per Windows / Download for Windows](https://github.com/Tures55/tures55-dictator-windows/releases/download/v1.2.5/Tures55Dictator-1.2.5-Setup.exe)**
 
-Il clic scarica subito `Tures55Dictator-1.2.4-Setup.exe` (circa 30 MB): aprilo e segui i passi. Non servono permessi di amministratore. Al primo avvio il programma scarica da solo il modello di riconoscimento vocale (circa 530 MB, una volta sola).
-One click downloads `Tures55Dictator-1.2.4-Setup.exe` (about 30 MB): open it and follow the steps. No administrator rights needed. On first start the program downloads the speech recognition model by itself (about 530 MB, only once).
+Il clic scarica subito `Tures55Dictator-1.2.5-Setup.exe` (circa 30 MB): aprilo e segui i passi. Non servono permessi di amministratore. Al primo avvio il programma scarica da solo il modello di riconoscimento vocale (circa 530 MB, una volta sola).
+One click downloads `Tures55Dictator-1.2.5-Setup.exe` (about 30 MB): open it and follow the steps. No administrator rights needed. On first start the program downloads the speech recognition model by itself (about 530 MB, only once).
 
 > Windows SmartScreen potrebbe avvisare che il programma non è firmato: scegli «Ulteriori informazioni» → «Esegui comunque».
 > Windows SmartScreen may warn that the program is unsigned: choose "More info" → "Run anyway".
@@ -73,9 +73,9 @@ Tures55 Dictator vive nell'area di notifica, vicino all'orologio, con un'icona a
 
 | Colori dell'icona | Menu (tasto destro sull'icona) |
 |---|---|
-| ![Grigia = spento, rossa = ascolto, gialla = caricamento](presentazione/icona_it.png) | ![Menu dell'icona](presentazione/menu_it.png) |
+| ![Grigia = spento, rossa = ascolto, gialla = caricamento, vuota = a riposo](presentazione/icona_it.png) | ![Menu dell'icona](presentazione/menu_it.png) |
 
-Dal menu: **Accendi / spegni la dettatura** (anche con un clic sinistro sull'icona), **Impostazioni**, **Avvia con Windows**, **Apri il registro** (utile se qualcosa non va) ed **Esci**.
+Dal menu: **Accendi / spegni la dettatura** (anche con un clic sinistro sull'icona), **Traduzione**, **Libera la memoria**, **Impostazioni**, **Avvia con Windows**, **Apri il registro** (utile se qualcosa non va) ed **Esci**.
 
 ### 4. Dettare
 
@@ -103,9 +103,31 @@ Nelle impostazioni puoi scegliere: rotellina **solo nei campi di testo** (consig
 - **Pausa che chiude la frase**: dopo quanto silenzio la frase viene corretta.
 - **Sensibilità al volume**: più basso = va bene anche con una **voce debole**; il programma si adatta comunque al rumore della stanza.
 - **Spegni dopo tanti secondi di silenzio**: 8 di serie (0 = mai).
+- **Libera la memoria dopo tanti minuti senza dettare**: 10 di serie (0 = mai).
 - **Scrivi parola per parola**, **numeri in cifre**, **suoni di acceso e spento**: si possono spegnere.
 
-### 7. Trascrizione e traduzione
+### 7. Liberare la memoria della scheda video
+
+Novità della 1.2.5. Quando è pronto, il modello occupa da 0,6 a circa 1 GB di memoria della scheda video. Se non detti, Tures55 Dictator
+la restituisce tutta e **resta pronto ai comandi**:
+
+- **da solo**, dopo **10 minuti** senza dettare (si cambia nelle impostazioni; `0` = mai);
+- **subito**, quando vuoi: clic destro sull'icona → **Libera la memoria**.
+
+A riposo l'icona è **vuota, solo il contorno**. Per ripartire usa i comandi di sempre: rotellina, pressione lunga
+o combinazione. Il microfono ascolta subito, mentre il modello si ricarica (poco più di un secondo sulla nostra
+scheda di prova): **le prime parole non si perdono**, compaiono solo un attimo dopo.
+«Libera la memoria» spegne anche il motore di traduzione, se l'ha acceso Tures55 Dictator (circa 5,5 GB); quello
+usato da Tures55 Translator non viene toccato. Mentre detti o traduci la memoria non viene mai liberata.
+
+| Misure su RTX 3060 | Memoria della scheda video |
+|---|---|
+| Appena pronto | 551 MB |
+| Dopo molte frasi lunghe | 751 MB |
+| **A riposo** | **0 MB** |
+| Dopo la ricarica | 554–580 MB |
+
+### 8. Trascrizione e traduzione
 
 Novità della 1.2.0: scrive quello che dici **e subito sotto la traduzione**, in una di 20 lingue.
 
@@ -179,9 +201,9 @@ Tures55 Dictator lives in the notification area, next to the clock, with a micro
 
 | Icon colors | Menu (right-click the icon) |
 |---|---|
-| ![Grey = off, red = listening, yellow = loading](presentazione/icona_en.png) | ![Icon menu](presentazione/menu_en.png) |
+| ![Grey = off, red = listening, yellow = loading, hollow = resting](presentazione/icona_en.png) | ![Icon menu](presentazione/menu_en.png) |
 
-From the menu: **Turn dictation on / off** (also with a left click on the icon), **Settings**, **Start with Windows**, **Open the log** (useful if something goes wrong) and **Exit**.
+From the menu: **Turn dictation on / off** (also with a left click on the icon), **Translation**, **Free memory**, **Settings**, **Start with Windows**, **Open the log** (useful if something goes wrong) and **Exit**.
 
 ### 4. Dictating
 
@@ -209,9 +231,31 @@ In the settings you can choose: middle-click **only in text fields** (recommende
 - **Pause that ends the sentence**: how much silence before the sentence is corrected.
 - **Volume sensitivity**: lower = works even with a **soft voice**; the program also adapts to the room's background noise.
 - **Turn off after seconds of silence**: 8 by default (0 = never).
+- **Free the memory after this many minutes without dictating**: 10 by default (0 = never).
 - **Type word by word**, **numbers as digits**, **on/off sounds**: can be turned off.
 
-### 7. Dictation and translation
+### 7. Freeing the graphics card memory
+
+New in 1.2.5. When ready, the model takes from 0.6 to about 1 GB of graphics card memory. When you are not dictating, Tures55 Dictator
+gives all of it back and **stays ready for your commands**:
+
+- **by itself**, after **10 minutes** without dictating (adjustable in the settings; `0` = never);
+- **right away**, whenever you like: right-click the icon → **Free memory**.
+
+While resting, the icon is **hollow, just an outline**. To start again use the usual commands: middle-click, long press
+or shortcut. The microphone listens immediately while the model reloads (a little over one second on our test
+card): **your first words are not lost**, they just appear a moment later.
+"Free memory" also stops the translation engine if Tures55 Dictator started it (about 5.5 GB); the one used by
+Tures55 Translator is left alone. Memory is never freed while you are dictating or translating.
+
+| Measured on an RTX 3060 | Graphics card memory |
+|---|---|
+| Just ready | 551 MB |
+| After many long sentences | 751 MB |
+| **Resting** | **0 MB** |
+| After reloading | 554–580 MB |
+
+### 8. Dictation and translation
 
 New in 1.2.0: it types what you say **and, right below, the translation**, in one of 20 languages.
 
